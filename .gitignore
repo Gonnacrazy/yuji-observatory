@@ -1,0 +1,26 @@
+.venv/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.tsbuildinfo
+.env
+data/
+*.log
+artifacts/
+integrations/MediaCrawler/
+integrations/runtime/
+integrations/weixin-reference/
+integrations/qq-reference/
+
+# Workstation-only references, deployment helper and generated release bundle.
+/前端及大屏参考/
+/后端agent涉及参考/
+/yuji-frontend.zip
+/yuji-frontend.tmp.zip
+/scripts/remote_session.py
+/docs/verification-*.json
+/docs/preview.jpg
+/docs/round2.md
+/docs/round3.md

@@ -1,0 +1,28 @@
+# Place static frontend/dist files in /var/www/yuji.
+# Windows backend listens on localhost:8765. A private authenticated tunnel
+# must expose it only on the Linux server's loopback port 18765.
+# Configure TLS certificates and a real server_name before Internet deployment.
+server {
+    listen 80;
+    server_name localhost;
+    root /var/www/yuji;
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+
+    location /api/ {
+        proxy_pass http://127.0.0.1:18765;
+        proxy_set_header Host $host;
+        proxy_set_header Authorization $http_authorization;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_connect_timeout 5s;
+        proxy_read_timeout 90s;
+        client_max_body_size 1m;
+    }
+
+    location = /snapshot.json {
+        add_header Cache-Control "no-store";
+    }
+}

@@ -1,0 +1,21 @@
+.record-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:18px 20px;border-top:3px solid #172638;border-bottom:1px solid #c9c9bf;color:#172638}
+.record-head h2,.directory-grid .source-card-heading h2{font-family:Georgia,"Songti SC","SimSun",serif;line-height:1.4}
+.record-head h2{margin:0;font-size:22px}.record-head>span,.record-ref{color:#546174;font-size:12px;font-variant-numeric:tabular-nums}
+.record-ledger.panel,.directory-grid .source-card.panel{border-radius:2px;background:#fffefa;box-shadow:none}
+.record-ledger .event-table th{background:#efeee7;color:#485565}
+.record-ledger .event-table td{vertical-align:middle}
+.record-ledger .event-table .event-title{color:#172638;font-size:16px;line-height:1.55}.record-ledger .event-title:hover{color:#3159bf;text-decoration:underline}
+.record-ref{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin-bottom:4px;overflow-wrap:anywhere}
+.record-ref span:first-child{color:#805230;border-left:2px solid #ac764e;padding-left:6px}
+.source-directory>.record-head{padding-inline:0}.source-directory>.notice{margin:12px 0;background:#f0efe8;color:#475464;border-color:#d8d6cb}
+.source-directory .directory-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.directory-grid .source-card.panel{min-width:0;border:1px solid #cdcfc8;border-top:2px solid #172638}
+.directory-grid .source-logo,.directory-grid .source-logo.purple{color:#3159bf;background:#e9edf7;border-radius:2px}
+.directory-grid .source-card-heading h2{font-size:19px;margin:2px 0}
+.directory-grid .source-card-heading small{color:#596372}
+.directory-grid .source-stat-grid{background:#f6f5f0;border-radius:0;border-block:1px solid #ddddd4}
+.directory-grid .source-stat-grid strong{color:#172638;font-family:Georgia,serif;font-variant-numeric:tabular-nums}
+.directory-grid .source-card-footer a{color:#3159bf}.directory-grid .source-card-footer{margin-top:auto}
+.directory-grid .source-card{display:flex;flex-direction:column}
+@media(max-width:800px){.record-ledger .event-table td:nth-child(4)::before{content:none}.record-ledger .event-table td:nth-child(3)::before{content:'更新 '}.record-head{padding:14px}.source-directory .directory-grid{grid-template-columns:1fr}}
+
